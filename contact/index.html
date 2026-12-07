@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Jerusalem Lodge No. 506</title>
+<meta name="description" content="Contact Jerusalem Lodge No. 506, or reach the Tacony Masonic Temple Association about renting the hall.">
+<link rel="icon" href="/assets/emblem.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <img src="/assets/emblem.svg" alt="Square and Compasses" class="emblem">
+    <div class="site-title">
+      <h1>Jerusalem Lodge No. 506</h1>
+      <p>Free &amp; Accepted Masons &middot; Frankford, Philadelphia, PA</p>
+    </div>
+  </div>
+</header>
+
+<nav class="main-nav">
+  <ul>
+      <li><a href="/">Welcome</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/contact/" class="active">Contact</a></li>
+      <li><a href="/calendar/">Calendar</a></li>
+      <li><a href="/links/">Links</a></li>
+      <li><a href="/past-masters/">Past Masters</a></li>
+      <li><a href="/officers/">Officers</a></li>
+      <li><a href="/membership-information/">Membership Information</a></li>
+      <li><a href="/history/">History</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<h2 class="page-title">Contact</h2>
+<p>If you would like to contact Jerusalem Lodge, please complete the form below with as much information as possible. Your correspondence will be routed to an appropriate Member.</p>
+<p>If you are interested in renting the Tacony Masonic Temple for an event, please contact the Temple Association at <a href="mailto:taconytemple@gmail.com">taconytemple@gmail.com</a>.</p>
+
+<div class="card">
+<form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+  <div>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+  </div>
+  <div>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+  </div>
+  <div>
+    <label for="website">Website (optional)</label>
+    <input type="text" id="website" name="website">
+  </div>
+  <div>
+    <label for="comment">Comment</label>
+    <textarea id="comment" name="comment" required></textarea>
+  </div>
+  <div>
+    <button type="submit" class="btn">Submit</button>
+  </div>
+</form>
+<p style="font-family:system-ui,-apple-system,sans-serif; font-size:0.8rem; color:var(--text-dim); margin-top:18px;">Form delivery via Formspree &mdash; replace <code>YOUR_FORM_ID</code> in the page source with your own form ID after creating a free account at formspree.io.</p>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Jerusalem Lodge No. 506, F&amp;AM</strong></p>
+    <p>Tacony Masonic Temple &middot; 4400 Magee Avenue, Philadelphia, PA 19135</p>
+    <p>Stated Meetings: 2nd Thursday of every month, 7:00 PM &middot; Education Night: 1st Monday, 7:00 PM</p>
+    <p><a href="https://www.facebook.com/jl506/">Facebook</a> &middot; <a href="/contact/">Contact Us</a></p>
+    <p>&copy; <span id="y"></span> Jerusalem Lodge No. 506</p>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

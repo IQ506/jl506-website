@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="48" fill="none" stroke="#c9a35f" stroke-width="2"/>
+  <!-- compasses -->
+  <path d="M50 18 L26 74 L38 74 L50 46 L62 74 L74 74 Z" fill="none" stroke="#c9a35f" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- square -->
+  <path d="M26 74 L26 54 L74 54 L74 74" fill="none" stroke="#c9a35f" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- G -->
+  <text x="50" y="46" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#c9a35f">G</text>
+</svg>
